@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://svyatoslav-33.github.io/sitemap.xml
