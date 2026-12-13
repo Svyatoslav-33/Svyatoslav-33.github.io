@@ -2,19 +2,21 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>Мой первый сайт</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сайт Святослава: веб-дизайн, программирование и создание сайтов.">
+  <title>Сайт Святослава</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
     <nav>
-      <a href="#">Главная</a>
-      <a href="#about">О мне</a>
-      <a href="#">Контакты</a>
+      <a href="#home">Главная</a>
+      <a href="#about">Обо мне</a>
+      <a href="#contacts">Контакты</a>
     </nav>
   </header>
 
-  <div class="content">
+  <main id="home" class="content">
     <h1>Добро пожаловать!</h1>
     <p>Привет! Меня зовут <span class="name">Святослав</span>.</p>
     <p>Я учусь в 8 классе и делаю сайты.</p>
@@ -43,12 +45,12 @@
       </div>
     </div>
 
-    <p style="text-align: center;"><strong>Подписывайся на мои соцсети внизу страницы :)</strong></p>
+    <p class="social-note"><strong>Подписывайся на мои соцсети внизу страницы :)</strong></p>
 
-    <button>Написать мне</button>
-  </div>
+    <a class="contact-button" href="#contacts">Написать мне</a>
+  </main>
 
-  <footer>
+  <footer id="contacts">
     <h3>Мои соцсети:</h3>
     <a href="#">VK</a> | <a href="#">Telegram</a> | <a href="#">YouTube</a>
     <p>© 2025 Сайт сделал Святослав, 8 класс</p>
